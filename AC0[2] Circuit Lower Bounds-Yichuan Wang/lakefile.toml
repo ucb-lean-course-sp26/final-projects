@@ -1,0 +1,24 @@
+name = "main"
+version = "0.1.0"
+defaultTargets = ["Project"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.longLine = false
+weak.linter.flexible = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "cslib"
+scope = "leanprover"
+rev = "main"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "master"
+
+[[lean_lib]]
+name = "Project"

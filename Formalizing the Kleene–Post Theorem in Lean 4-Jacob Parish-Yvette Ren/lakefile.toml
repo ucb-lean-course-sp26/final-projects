@@ -1,0 +1,11 @@
+name = "project"
+version = "0.1.0"
+defaultTargets = ["Project"]
+
+[[lean_lib]]
+name = "Project"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.28.0"
